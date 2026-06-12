@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geotrace"
+version = "0.1.0"
+description = "Reconstruct a travel timeline from your photo archive, fully offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "giuseros" }]
+keywords = ["exif", "gps", "travel", "google-photos", "takeout", "geocoding", "passport"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "Pillow>=10.0",
+    "pillow-heif>=0.13",
+    "reverse_geocoder>=1.5.1",
+    "numpy>=1.24",
+]
+
+[project.scripts]
+geotrace = "geotrace:main"
+
+[project.urls]
+Homepage = "https://github.com/giuseros/geotrace"
+Issues = "https://github.com/giuseros/geotrace/issues"
+
+[tool.setuptools]
+py-modules = ["geotrace"]

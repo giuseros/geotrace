@@ -1,0 +1,4 @@
+Pillow>=10.0
+pillow-heif>=0.13
+reverse_geocoder>=1.5.1
+numpy>=1.24

@@ -1,0 +1,19 @@
+# geotrace output — may contain personal location data, never commit
+geotrace_out/
+*_out/
+*.csv
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
